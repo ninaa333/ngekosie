@@ -16,7 +16,7 @@ return new class extends Migration
             $table->foreignId('boarding_house_id')->constrained();
             $table->string('photo');
             $table->string('content');
-            $table->int('rating');
+            $table->integer('rating');
             $table->timestamps();
         });
     }
